@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-29T07:24:58.370661+00:00",
+  "updated_at": "2026-11-29T20:29:42.119177+00:00",
   "trailers": [
+    {
+      "id": "top4dLESqDY",
+      "title": "The Elite: 61 Giorni All'Inferno | Trailer ufficiale - Paramount+",
+      "channel": "Paramount+",
+      "published": "2026-11-29T13:00:22+00:00",
+      "url": "https://www.youtube.com/watch?v=top4dLESqDY"
+    },
     {
       "id": "jEGDxSGQQbo",
       "title": "BUON NATALE PLANKTON Trailer Ita Ufficiale (2026)",
@@ -413,13 +420,6 @@
       "channel": "Box Office Trailers",
       "published": "2026-11-09T16:14:06+00:00",
       "url": "https://www.youtube.com/watch?v=8Ea5JMsEzUo"
-    },
-    {
-      "id": "eU1X5lPn5xM",
-      "title": "CoComelon: Il Film | Trailer Ufficiale",
-      "channel": "Universal Pictures",
-      "published": "2026-11-09T16:00:26+00:00",
-      "url": "https://www.youtube.com/watch?v=eU1X5lPn5xM"
     }
   ]
 }
