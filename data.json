@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-11-30T08:19:02.753010+00:00",
+  "updated_at": "2026-12-01T02:00:03.499089+00:00",
   "trailers": [
+    {
+      "id": "SRqvssXVIYY",
+      "title": "STAR WARS: STARFIGHTER (2027) | Teaser ITA | Ryan Gosling è Kade Auberon",
+      "channel": "FilmIsNow",
+      "published": "2026-11-30T18:30:32+00:00",
+      "url": "https://www.youtube.com/watch?v=SRqvssXVIYY"
+    },
+    {
+      "id": "vNOlA03RqWk",
+      "title": "KnockOut - Botte da comici | Trailer - Paramount+",
+      "channel": "Paramount+",
+      "published": "2026-11-30T17:02:40+00:00",
+      "url": "https://www.youtube.com/watch?v=vNOlA03RqWk"
+    },
+    {
+      "id": "JaeQzI-F1Aw",
+      "title": "MUSK | Trailer Ufficiale",
+      "channel": "Universal Pictures",
+      "published": "2026-11-30T16:05:08+00:00",
+      "url": "https://www.youtube.com/watch?v=JaeQzI-F1Aw"
+    },
+    {
+      "id": "TMGfB9q1Azs",
+      "title": "JUMANJI: OPEN WORLD \"Varani giganti attaccano la città\" Trailer Ita Ufficiale (2026)",
+      "channel": "Box Office Trailers",
+      "published": "2026-11-30T12:30:18+00:00",
+      "url": "https://www.youtube.com/watch?v=TMGfB9q1Azs"
+    },
     {
       "id": "top4dLESqDY",
       "title": "The Elite: 61 Giorni All'Inferno | Trailer ufficiale - Paramount+",
@@ -392,34 +420,6 @@
       "channel": "Apple TV+",
       "published": "2026-11-10T16:44:50+00:00",
       "url": "https://www.youtube.com/watch?v=JhIwpmslObY"
-    },
-    {
-      "id": "pXYUJ7zFFIA",
-      "title": "Scontrarsi a Natale - Trailer Ufficiale | Prime Video",
-      "channel": "Prime Video",
-      "published": "2026-11-10T16:01:01+00:00",
-      "url": "https://www.youtube.com/watch?v=pXYUJ7zFFIA"
-    },
-    {
-      "id": "vrh_ejvnGsU",
-      "title": "BLADE RUNNER 2099 | Trailer #2 ITA | Tutto può essere distrutto",
-      "channel": "FilmIsNow",
-      "published": "2026-11-10T14:07:39+00:00",
-      "url": "https://www.youtube.com/watch?v=vrh_ejvnGsU"
-    },
-    {
-      "id": "HFIOpZb5ykk",
-      "title": "Blade Runner 2099 - Trailer Finale | Prime Video",
-      "channel": "Prime Video",
-      "published": "2026-11-09T17:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=HFIOpZb5ykk"
-    },
-    {
-      "id": "8Ea5JMsEzUo",
-      "title": "COCOMELON IL FILM Trailer 2 Ita Ufficiale (2026)",
-      "channel": "Box Office Trailers",
-      "published": "2026-11-09T16:14:06+00:00",
-      "url": "https://www.youtube.com/watch?v=8Ea5JMsEzUo"
     }
   ]
 }
