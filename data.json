@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-04T07:55:06.288806+00:00",
+  "updated_at": "2026-12-04T20:48:29.856465+00:00",
   "trailers": [
+    {
+      "id": "cKJRN6IYLCU",
+      "title": "KnockOut - Botte da comici | Trailer - Paramount+",
+      "channel": "Paramount+",
+      "published": "2026-12-04T16:00:25+00:00",
+      "url": "https://www.youtube.com/watch?v=cKJRN6IYLCU"
+    },
+    {
+      "id": "VXLmhCRoNj0",
+      "title": "PANICO CONTROLLATO (2027) | Trailer ITA | Julia Roberts, Eddie Redmayne, Elizabeth Olsen",
+      "channel": "FilmIsNow",
+      "published": "2026-12-04T15:33:39+00:00",
+      "url": "https://www.youtube.com/watch?v=VXLmhCRoNj0"
+    },
+    {
+      "id": "Qxf-KLxeKw4",
+      "title": "Panico Controllato | Teaser Trailer Ufficiale",
+      "channel": "Warner Bros.",
+      "published": "2026-12-04T15:00:20+00:00",
+      "url": "https://www.youtube.com/watch?v=Qxf-KLxeKw4"
+    },
+    {
+      "id": "s5M-uh5ckyo",
+      "title": "Nemesi | Teaser Ufficiale | Netflix Italia",
+      "channel": "Netflix",
+      "published": "2026-12-04T11:00:00+00:00",
+      "url": "https://www.youtube.com/watch?v=s5M-uh5ckyo"
+    },
     {
       "id": "tPFLEmoAm1M",
       "title": "Marvel’s Iron Man (2027) | Trailer Ufficiale | Tony Stark torna in un nuovo videogioco",
@@ -392,34 +420,6 @@
       "channel": "Box Office Trailers",
       "published": "2026-11-19T13:04:31+00:00",
       "url": "https://www.youtube.com/watch?v=eVZzp7SpV7w"
-    },
-    {
-      "id": "yhCeSSQHzzE",
-      "title": "BENTORNATI AL SUD (2026) | Teaser ITA | Bisio e Siani di nuovo insieme",
-      "channel": "FilmIsNow",
-      "published": "2026-11-19T10:06:55+00:00",
-      "url": "https://www.youtube.com/watch?v=yhCeSSQHzzE"
-    },
-    {
-      "id": "RM79I3b73-8",
-      "title": "FRISCO KING Trailer Ita Ufficiale (2026) Samuel L. Jackson, Sylvester Stallone",
-      "channel": "Box Office Trailers",
-      "published": "2026-11-18T16:48:50+00:00",
-      "url": "https://www.youtube.com/watch?v=RM79I3b73-8"
-    },
-    {
-      "id": "z_N40SqKZb8",
-      "title": "Frisco King | Trailer Ufficiale - Paramount+",
-      "channel": "Paramount+",
-      "published": "2026-11-18T16:33:26+00:00",
-      "url": "https://www.youtube.com/watch?v=z_N40SqKZb8"
-    },
-    {
-      "id": "-OkJ0xMWom0",
-      "title": "RIMANI ANCORA (2027) | Trailer ITA | Il nuovo film di M. Night Shyamalan",
-      "channel": "FilmIsNow",
-      "published": "2026-11-18T09:05:57+00:00",
-      "url": "https://www.youtube.com/watch?v=-OkJ0xMWom0"
     }
   ]
 }
