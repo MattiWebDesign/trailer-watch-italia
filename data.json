@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-05T20:28:16.076859+00:00",
+  "updated_at": "2026-12-06T07:29:40.365080+00:00",
   "trailers": [
+    {
+      "id": "RyHED57WQ3o",
+      "title": "Vought Rising – Trailer Ufficiale | Prime Video",
+      "channel": "Prime Video",
+      "published": "2026-12-05T22:27:57+00:00",
+      "url": "https://www.youtube.com/watch?v=RyHED57WQ3o"
+    },
     {
       "id": "IxsxaUp6jr8",
       "title": "I FILM PIÙ ATTESI PER QUESTE FESTE (Trailer Ufficiali 2026)",
@@ -413,13 +420,6 @@
       "channel": "Box Office Trailers",
       "published": "2026-11-19T14:22:14+00:00",
       "url": "https://www.youtube.com/watch?v=VMvQWBRZaTs"
-    },
-    {
-      "id": "5Ji6xJQESYk",
-      "title": "L'usignolo - Dal 18 marzo solo al cinema - Teaser trailer",
-      "channel": "Sony Pictures",
-      "published": "2026-11-19T14:12:57+00:00",
-      "url": "https://www.youtube.com/watch?v=5Ji6xJQESYk"
     }
   ]
 }
