@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-07T08:05:44.070583+00:00",
+  "updated_at": "2026-12-08T01:58:18.611540+00:00",
   "trailers": [
+    {
+      "id": "I81D5Pdcr_A",
+      "title": "Godzilla e Kong - Supernova | Domani il Teaser Trailer",
+      "channel": "Warner Bros.",
+      "published": "2026-12-07T18:00:32+00:00",
+      "url": "https://www.youtube.com/watch?v=I81D5Pdcr_A"
+    },
+    {
+      "id": "OnzEt9SVW-4",
+      "title": "Accio trailer ✨  #HarryPotterHBO",
+      "channel": "HBO Max",
+      "published": "2026-12-07T16:07:27+00:00",
+      "url": "https://www.youtube.com/watch?v=OnzEt9SVW-4"
+    },
+    {
+      "id": "WjeYnwMzA3Q",
+      "title": "Tempesta - Trailer Ufficiale | Prime Video",
+      "channel": "Prime Video",
+      "published": "2026-12-07T15:03:46+00:00",
+      "url": "https://www.youtube.com/watch?v=WjeYnwMzA3Q"
+    },
+    {
+      "id": "NM3gyBUzjnQ",
+      "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE Trailer Ita Ufficiale (2027)",
+      "channel": "Box Office Trailers",
+      "published": "2026-12-07T08:54:33+00:00",
+      "url": "https://www.youtube.com/watch?v=NM3gyBUzjnQ"
+    },
+    {
+      "id": "uk1iVneRMUo",
+      "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE (2027) | Trailer ITA | Il gran finale",
+      "channel": "FilmIsNow",
+      "published": "2026-12-07T08:49:11+00:00",
+      "url": "https://www.youtube.com/watch?v=uk1iVneRMUo"
+    },
+    {
+      "id": "WKIUCByuTFY",
+      "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE (2027) | Trailer V.O. | Il gran finale di Miles Morales",
+      "channel": "FilmIsNow",
+      "published": "2026-12-07T08:33:19+00:00",
+      "url": "https://www.youtube.com/watch?v=WKIUCByuTFY"
+    },
+    {
+      "id": "QoTAG2q7rkY",
+      "title": "Spider-Man: Beyond The Spider-Verse | Dal 16 giugno al cinema | Trailer Ufficiale",
+      "channel": "Sony Pictures",
+      "published": "2026-12-07T08:33:00+00:00",
+      "url": "https://www.youtube.com/watch?v=QoTAG2q7rkY"
+    },
     {
       "id": "RyHED57WQ3o",
       "title": "Vought Rising – Trailer Ufficiale | Prime Video",
@@ -371,55 +420,6 @@
       "channel": "Paramount+",
       "published": "2026-11-22T10:00:22+00:00",
       "url": "https://www.youtube.com/watch?v=ihMJyVJMJ08"
-    },
-    {
-      "id": "Ku5yVAAonEU",
-      "title": "Chiara | Trailer Ufficiale | Netflix Italia",
-      "channel": "Netflix",
-      "published": "2026-11-21T16:00:00+00:00",
-      "url": "https://www.youtube.com/watch?v=Ku5yVAAonEU"
-    },
-    {
-      "id": "-96vXd53ufE",
-      "title": "I MIGLIORI NUOVI FILM 2026 e 2027 Trailer",
-      "channel": "Box Office Trailers",
-      "published": "2026-11-20T18:01:55+00:00",
-      "url": "https://www.youtube.com/watch?v=-96vXd53ufE"
-    },
-    {
-      "id": "B1cLo1po_8M",
-      "title": "Presumed Innocent — Season 2 Official Teaser | Apple TV",
-      "channel": "Apple TV+",
-      "published": "2026-11-20T13:59:55+00:00",
-      "url": "https://www.youtube.com/watch?v=B1cLo1po_8M"
-    },
-    {
-      "id": "0XSCZ-lBzG8",
-      "title": "La sacra reliquia - Trailer ufficiale | Prime Video",
-      "channel": "Prime Video",
-      "published": "2026-11-20T01:00:33+00:00",
-      "url": "https://www.youtube.com/watch?v=0XSCZ-lBzG8"
-    },
-    {
-      "id": "rdQbhClV_3M",
-      "title": "Invincible Stagione 5 Teaser Trailer | Prime Video",
-      "channel": "Prime Video",
-      "published": "2026-11-19T17:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=rdQbhClV_3M"
-    },
-    {
-      "id": "3apbjxuFUYo",
-      "title": "L'USIGNOLO (2027) | Trailer ITA | Dakota ed Elle Fanning sfidano l’occupazione nazista",
-      "channel": "FilmIsNow",
-      "published": "2026-11-19T15:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=3apbjxuFUYo"
-    },
-    {
-      "id": "VMvQWBRZaTs",
-      "title": "L'USIGNOLO Trailer Ita Ufficiale (2027) Elle Fanning",
-      "channel": "Box Office Trailers",
-      "published": "2026-11-19T14:22:14+00:00",
-      "url": "https://www.youtube.com/watch?v=VMvQWBRZaTs"
     }
   ]
 }
