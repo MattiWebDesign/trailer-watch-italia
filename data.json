@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-08T18:22:01.019215+00:00",
+  "updated_at": "2026-12-09T11:18:08.820029+00:00",
   "trailers": [
+    {
+      "id": "lnSI6jKOs1A",
+      "title": "GODZILLA E KONG - SUPERNOVA (2027) | Teaser ITA | Cosa sta cadendo dal cielo?",
+      "channel": "FilmIsNow",
+      "published": "2026-12-09T10:10:20+00:00",
+      "url": "https://www.youtube.com/watch?v=lnSI6jKOs1A"
+    },
+    {
+      "id": "uXikec2zQw0",
+      "title": "Harry Potter e la Pietra Filosofale Serie Originale HBO - Trailer Ufficiale | HBO Max su Prime Video",
+      "channel": "Prime Video",
+      "published": "2026-12-08T20:02:34+00:00",
+      "url": "https://www.youtube.com/watch?v=uXikec2zQw0"
+    },
     {
       "id": "8IcuvwCof4o",
       "title": "Godzilla e Kong -  Supernova | Teaser Trailer Ufficiale",
@@ -406,20 +420,6 @@
       "channel": "Prime Video",
       "published": "2026-11-23T18:00:38+00:00",
       "url": "https://www.youtube.com/watch?v=FmcV_FZPVBA"
-    },
-    {
-      "id": "q3piBRGbvpk",
-      "title": "K-POP: VIVI IL TUO SOGNO Trailer Ita Ufficiale (2027)",
-      "channel": "Box Office Trailers",
-      "published": "2026-11-23T14:21:18+00:00",
-      "url": "https://www.youtube.com/watch?v=q3piBRGbvpk"
-    },
-    {
-      "id": "tdhPMRtwRik",
-      "title": "Avengers: Doomsday | Trailer Finale | Dal 16 Dicembre al Cinema",
-      "channel": "Marvel",
-      "published": "2026-11-23T14:18:29+00:00",
-      "url": "https://www.youtube.com/watch?v=tdhPMRtwRik"
     }
   ]
 }
