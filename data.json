@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-11T15:02:50.423023+00:00",
+  "updated_at": "2026-12-12T09:32:26.164981+00:00",
   "trailers": [
+    {
+      "id": "PpRd1JD0GHQ",
+      "title": "Garfield | Trailer Ufficiale - Paramount+",
+      "channel": "Paramount+",
+      "published": "2026-12-11T17:10:44+00:00",
+      "url": "https://www.youtube.com/watch?v=PpRd1JD0GHQ"
+    },
+    {
+      "id": "oBAXmHrIyDU",
+      "title": "Frisco King | Trailer Ufficiale - Paramount+",
+      "channel": "Paramount+",
+      "published": "2026-12-11T17:10:27+00:00",
+      "url": "https://www.youtube.com/watch?v=oBAXmHrIyDU"
+    },
     {
       "id": "rzj1CU0c0lw",
       "title": "Fallout Shelter: L’Esperimento | Trailer ITA |  | Un bunker, un milione di dollari",
@@ -406,20 +420,6 @@
       "channel": "FilmIsNow",
       "published": "2026-12-02T15:06:34+00:00",
       "url": "https://www.youtube.com/watch?v=0tUNJfeIoDQ"
-    },
-    {
-      "id": "iNI6yE1nvKQ",
-      "title": "THE ONE PIECE | Trailer ufficiale | Netflix Italia",
-      "channel": "Netflix",
-      "published": "2026-12-02T15:00:03+00:00",
-      "url": "https://www.youtube.com/watch?v=iNI6yE1nvKQ"
-    },
-    {
-      "id": "Ez0K72bsvIE",
-      "title": "Emily in Paris - Stagione finale | Trailer ufficiale | Netflix Italia",
-      "channel": "Netflix",
-      "published": "2026-12-02T14:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=Ez0K72bsvIE"
     }
   ]
 }
