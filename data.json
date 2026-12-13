@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-12T09:32:26.164981+00:00",
+  "updated_at": "2026-12-13T04:24:05.681062+00:00",
   "trailers": [
+    {
+      "id": "1AphKq0Ug0U",
+      "title": "Dimmelo in segreto - Teaser Ufficiale | Prime Video",
+      "channel": "Prime Video",
+      "published": "2026-12-12T15:00:54+00:00",
+      "url": "https://www.youtube.com/watch?v=1AphKq0Ug0U"
+    },
     {
       "id": "PpRd1JD0GHQ",
       "title": "Garfield | Trailer Ufficiale - Paramount+",
@@ -413,13 +420,6 @@
       "channel": "Box Office Trailers",
       "published": "2026-12-02T16:12:20+00:00",
       "url": "https://www.youtube.com/watch?v=zFmwfi1HBtA"
-    },
-    {
-      "id": "0tUNJfeIoDQ",
-      "title": "WIFE & DOG (2027) | Trailer ITA | Benedict Cumberbatch, Rosamund Pike e Anthony Hopkins",
-      "channel": "FilmIsNow",
-      "published": "2026-12-02T15:06:34+00:00",
-      "url": "https://www.youtube.com/watch?v=0tUNJfeIoDQ"
     }
   ]
 }
