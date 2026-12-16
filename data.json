@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-15T13:54:46.184209+00:00",
+  "updated_at": "2026-12-16T08:32:09.120131+00:00",
   "trailers": [
+    {
+      "id": "WXVJ19V6IrU",
+      "title": "Lil Kev S02 | Trailer Ufficiale - Paramount+",
+      "channel": "Paramount+",
+      "published": "2026-12-16T07:00:24+00:00",
+      "url": "https://www.youtube.com/watch?v=WXVJ19V6IrU"
+    },
+    {
+      "id": "5nzUCNp7M8o",
+      "title": "Mayor of Kingstown S05 | Trailer Ufficiale - Paramount+",
+      "channel": "Paramount+",
+      "published": "2026-12-15T16:13:03+00:00",
+      "url": "https://www.youtube.com/watch?v=5nzUCNp7M8o"
+    },
     {
       "id": "59Cj35QDnGg",
       "title": "Narnia: Il Nipote del Mago | Trailer Ufficiale",
@@ -406,20 +420,6 @@
       "channel": "Paramount+",
       "published": "2026-12-04T16:00:25+00:00",
       "url": "https://www.youtube.com/watch?v=cKJRN6IYLCU"
-    },
-    {
-      "id": "VXLmhCRoNj0",
-      "title": "PANICO CONTROLLATO (2027) | Trailer ITA | Julia Roberts, Eddie Redmayne, Elizabeth Olsen",
-      "channel": "FilmIsNow",
-      "published": "2026-12-04T15:33:39+00:00",
-      "url": "https://www.youtube.com/watch?v=VXLmhCRoNj0"
-    },
-    {
-      "id": "Qxf-KLxeKw4",
-      "title": "Panico Controllato | Teaser Trailer Ufficiale",
-      "channel": "Warner Bros.",
-      "published": "2026-12-04T15:00:20+00:00",
-      "url": "https://www.youtube.com/watch?v=Qxf-KLxeKw4"
     }
   ]
 }
