@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-17T05:50:16.577008+00:00",
+  "updated_at": "2026-12-17T13:00:12.050832+00:00",
   "trailers": [
+    {
+      "id": "SCGaR--BXGM",
+      "title": "NARNIA: IL NIPOTE DEL MAGO (2027) | Trailer ITA | Dove tutto ha avuto inizio",
+      "channel": "FilmIsNow",
+      "published": "2026-12-17T08:15:37+00:00",
+      "url": "https://www.youtube.com/watch?v=SCGaR--BXGM"
+    },
     {
       "id": "14a6Ixof514",
       "title": "Landman S3 | Trailer Ufficiale- Paramount+",
@@ -413,13 +420,6 @@
       "channel": "FilmIsNow",
       "published": "2026-12-07T08:49:11+00:00",
       "url": "https://www.youtube.com/watch?v=uk1iVneRMUo"
-    },
-    {
-      "id": "WKIUCByuTFY",
-      "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE (2027) | Trailer V.O. | Il gran finale di Miles Morales",
-      "channel": "FilmIsNow",
-      "published": "2026-12-07T08:33:19+00:00",
-      "url": "https://www.youtube.com/watch?v=WKIUCByuTFY"
     }
   ]
 }
