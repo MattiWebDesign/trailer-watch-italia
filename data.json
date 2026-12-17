@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-17T13:00:12.050832+00:00",
+  "updated_at": "2026-12-17T22:03:08.156134+00:00",
   "trailers": [
+    {
+      "id": "8wD1G0Mypmg",
+      "title": "Jumanji: Open World | Trailer Ufficiale 3",
+      "channel": "Sony Pictures",
+      "published": "2026-12-17T18:55:14+00:00",
+      "url": "https://www.youtube.com/watch?v=8wD1G0Mypmg"
+    },
     {
       "id": "SCGaR--BXGM",
       "title": "NARNIA: IL NIPOTE DEL MAGO (2027) | Trailer ITA | Dove tutto ha avuto inizio",
@@ -413,13 +420,6 @@
       "channel": "Box Office Trailers",
       "published": "2026-12-07T08:54:33+00:00",
       "url": "https://www.youtube.com/watch?v=NM3gyBUzjnQ"
-    },
-    {
-      "id": "uk1iVneRMUo",
-      "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE (2027) | Trailer ITA | Il gran finale",
-      "channel": "FilmIsNow",
-      "published": "2026-12-07T08:49:11+00:00",
-      "url": "https://www.youtube.com/watch?v=uk1iVneRMUo"
     }
   ]
 }
