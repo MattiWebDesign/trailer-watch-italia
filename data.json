@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-18T05:19:59.181642+00:00",
+  "updated_at": "2026-12-18T12:42:40.244779+00:00",
   "trailers": [
+    {
+      "id": "jU-GOzNCJ34",
+      "title": "JUMANJI: OPEN WORLD (2026) | Trailer ITA 3 | Dwayne Johnson torna per l'avventura finale",
+      "channel": "FilmIsNow",
+      "published": "2026-12-18T09:17:28+00:00",
+      "url": "https://www.youtube.com/watch?v=jU-GOzNCJ34"
+    },
     {
       "id": "8wD1G0Mypmg",
       "title": "Jumanji: Open World | Trailer Ufficiale 3",
@@ -413,13 +420,6 @@
       "channel": "Prime Video",
       "published": "2026-12-07T15:03:46+00:00",
       "url": "https://www.youtube.com/watch?v=WjeYnwMzA3Q"
-    },
-    {
-      "id": "NM3gyBUzjnQ",
-      "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE Trailer Ita Ufficiale (2027)",
-      "channel": "Box Office Trailers",
-      "published": "2026-12-07T08:54:33+00:00",
-      "url": "https://www.youtube.com/watch?v=NM3gyBUzjnQ"
     }
   ]
 }
