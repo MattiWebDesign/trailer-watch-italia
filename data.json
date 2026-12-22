@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-22T00:33:17.384244+00:00",
+  "updated_at": "2026-12-22T13:58:30.850119+00:00",
   "trailers": [
+    {
+      "id": "j0Q7VS9DJqE",
+      "title": "THE PITT 3 | Trailer ITA | Noah Wyle torna in prima linea",
+      "channel": "FilmIsNow",
+      "published": "2026-12-22T10:30:04+00:00",
+      "url": "https://www.youtube.com/watch?v=j0Q7VS9DJqE"
+    },
+    {
+      "id": "UJgT6fvkJck",
+      "title": "THE EXORCIST: I MARTIRI (2027) | Trailer ITA | Il ritorno dell'incubo",
+      "channel": "FilmIsNow",
+      "published": "2026-12-22T09:30:34+00:00",
+      "url": "https://www.youtube.com/watch?v=UJgT6fvkJck"
+    },
     {
       "id": "L6lKPY9FowE",
       "title": "Verity - Trailer Ufficiale | Prime Video",
@@ -406,20 +420,6 @@
       "channel": "Box Office Trailers",
       "published": "2026-12-09T15:23:52+00:00",
       "url": "https://www.youtube.com/watch?v=_pmt8cbbJoM"
-    },
-    {
-      "id": "wyLqspaYXoE",
-      "title": "THE WANTED MAN Trailer Ita Ufficiale (2026) Hugh Laurie",
-      "channel": "Box Office Trailers",
-      "published": "2026-12-09T15:08:10+00:00",
-      "url": "https://www.youtube.com/watch?v=wyLqspaYXoE"
-    },
-    {
-      "id": "jH0_d4i72WQ",
-      "title": "Neuromancer — Vitals | Official Teaser | Apple TV",
-      "channel": "Apple TV+",
-      "published": "2026-12-09T14:59:46+00:00",
-      "url": "https://www.youtube.com/watch?v=jH0_d4i72WQ"
     }
   ]
 }
