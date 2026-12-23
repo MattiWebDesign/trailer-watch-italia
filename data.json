@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-23T13:46:08.788022+00:00",
+  "updated_at": "2026-12-23T22:55:00.083287+00:00",
   "trailers": [
+    {
+      "id": "oqpxCz0r45w",
+      "title": "Il problema dei 3 corpi - Stagione 2 | Trailer ufficiale | Netflix Italia",
+      "channel": "Netflix",
+      "published": "2026-12-23T15:00:04+00:00",
+      "url": "https://www.youtube.com/watch?v=oqpxCz0r45w"
+    },
+    {
+      "id": "PVXjXC3N1kw",
+      "title": "ANYTHING BUT GHOSTS Trailer Ita Ufficiale (2026) Aaron Paul, David Harbour",
+      "channel": "Box Office Trailers",
+      "published": "2026-12-23T13:58:22+00:00",
+      "url": "https://www.youtube.com/watch?v=PVXjXC3N1kw"
+    },
     {
       "id": "aaE3A3FLLrU",
       "title": "ANYTHING BUT GHOSTS | Trailer Ufficiale (Universal Pictures) - HD",
@@ -406,20 +420,6 @@
       "channel": "FilmIsNow",
       "published": "2026-12-10T09:17:13+00:00",
       "url": "https://www.youtube.com/watch?v=VCaqrjgBpj4"
-    },
-    {
-      "id": "tsmiEfeOg7g",
-      "title": "Criminal - Trailer Ufficiale | Prime Video",
-      "channel": "Prime Video",
-      "published": "2026-12-09T17:01:17+00:00",
-      "url": "https://www.youtube.com/watch?v=tsmiEfeOg7g"
-    },
-    {
-      "id": "ZsvyQeR4yHg",
-      "title": "THE WANTED MAN | Trailer ITA | Hugh Laurie ha un conto da saldare",
-      "channel": "FilmIsNow",
-      "published": "2026-12-09T17:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=ZsvyQeR4yHg"
     }
   ]
 }
