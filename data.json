@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T13:50:33.196810+00:00",
+  "updated_at": "2026-12-24T22:52:23.186478+00:00",
   "trailers": [
+    {
+      "id": "c-kkZ3NEXr0",
+      "title": "JUMANJI: OPEN WORLD Tutte le clip + i trailer Ita Ufficiale (2026)",
+      "channel": "Box Office Trailers",
+      "published": "2026-12-24T15:30:30+00:00",
+      "url": "https://www.youtube.com/watch?v=c-kkZ3NEXr0"
+    },
     {
       "id": "oqpxCz0r45w",
       "title": "Il problema dei 3 corpi - Stagione 2 | Trailer ufficiale | Netflix Italia",
@@ -413,13 +420,6 @@
       "channel": "Box Office Trailers",
       "published": "2026-12-10T10:42:48+00:00",
       "url": "https://www.youtube.com/watch?v=-0cfrGcUMRE"
-    },
-    {
-      "id": "VCaqrjgBpj4",
-      "title": "Harry Potter e la Pietra Filosofale (2026) | Trailer Finale | La magia ritorna",
-      "channel": "FilmIsNow",
-      "published": "2026-12-10T09:17:13+00:00",
-      "url": "https://www.youtube.com/watch?v=VCaqrjgBpj4"
     }
   ]
 }
