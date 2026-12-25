@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-25T05:57:50.037402+00:00",
+  "updated_at": "2026-12-25T13:43:57.900270+00:00",
   "trailers": [
+    {
+      "id": "n1vxFWRDrUM",
+      "title": "Bridgerton - Stagione 5 | Teaser ufficiale | Netflix Italia",
+      "channel": "Netflix",
+      "published": "2026-12-25T13:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=n1vxFWRDrUM"
+    },
     {
       "id": "c-kkZ3NEXr0",
       "title": "JUMANJI: OPEN WORLD Tutte le clip + i trailer Ita Ufficiale (2026)",
@@ -413,13 +420,6 @@
       "channel": "FilmIsNow",
       "published": "2026-12-10T10:45:39+00:00",
       "url": "https://www.youtube.com/watch?v=HxEeLaC4ZMM"
-    },
-    {
-      "id": "-0cfrGcUMRE",
-      "title": "BALLE SPAZIALI 2: UN NUOVO SFORZO Trailer Ita Ufficiale (2027)",
-      "channel": "Box Office Trailers",
-      "published": "2026-12-10T10:42:48+00:00",
-      "url": "https://www.youtube.com/watch?v=-0cfrGcUMRE"
     }
   ]
 }
