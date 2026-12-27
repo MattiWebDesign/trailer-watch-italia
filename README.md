@@ -24,6 +24,7 @@ database: solo file statici nel repository, aggiornati ogni sei ore da GitHub Ac
 | `data.json` | Elenco dei trailer mostrati dal sito |
 | `seen_ids.json` | ID YouTube già elaborati, per non riproporre gli stessi video |
 | `assets/` | Favicon, icona iOS e immagine di anteprima per le condivisioni |
+| `assets/fonts/` | Plus Jakarta Sans (licenza SIL OFL, in `OFL.txt`), ospitato col sito: nessuna richiesta a Google Fonts |
 | `scripts/check_trailers.py` | Lo scraper dei feed YouTube |
 | `scripts/notify_telegram.py` | Invio delle notifiche Telegram |
 | `scripts/report_broken_channels.py` | Apre e chiude le issue sui canali che non rispondono |
@@ -44,19 +45,21 @@ vengono versionati.
 - Paginazione a 20 card per pagina (`PAGE_SIZE` in `index.html`), con pagina
   corrente nell'URL: `?pagina=2`
 - Player YouTube in finestra modale, senza uscire dal sito
-- Contatore live dall'ultimo controllo e conto alla rovescia al prossimo
-- Tessera **"Da vedere"** fra le statistiche: mostra quanti trailer non hai ancora
-  visto (esclusi gli eliminati) e si aggiorna a ogni segno di visto. Cliccandola l'elenco
+- Quattro riquadri di statistiche: da vedere, trailer raccolti (con le uscite degli
+  ultimi 7 giorni), piattaforme (con la quota di ciascuna) e conto alla rovescia al
+  prossimo controllo, con l'orario dell'ultimo
+- Riquadro **"Da vedere"**, ripetuto come voce del menu: mostra quanti trailer non hai ancora
+  visto (esclusi gli eliminati) e si aggiorna a ogni segno di visto. Cliccandolo l'elenco
   si limita ai soli da vedere (`?da_vedere=1`); il filtro si toglie con un altro clic o
   con "Azzera filtri". Con il filtro attivo un trailer appena visto esce dall'elenco
 - Etichetta "Nuovo" sui trailer usciti nelle ultime 72 ore
 - Segna i trailer come visti dall'icona sulla card, dalla selezione multipla, dallo
   swipe o dal pulsante "Segna visto e chiudi" in fondo al player. I due stati sono
   pensati per essere opposti, non uno solo "più scuro" dell'altro:
-  - **da vedere**: titolo in grassetto con un pallino a gradiente davanti, miniatura a
+  - **da vedere**: titolo in grassetto con un pallino indaco davanti, miniatura a
     colori (più la pillola "Nuovo" se è uscito da meno di 72 ore);
-  - **visto**: resta in elenco ma arretra. La miniatura è sfocata, in bianco e nero e
-    molto scura, con una grande spunta verde "Visto" al centro. Titolo e metadati
+  - **visto**: resta in elenco ma arretra. La card perde il riempimento e la miniatura è
+    sfocata, in bianco e nero e molto scura, con una grande spunta verde "Visto" al centro. Titolo e metadati
     quasi spariscono. Né l'hover né il tocco ridanno colore alla miniatura (su touch
     l'hover resta attaccato dopo un tap e il trailer sembrerebbe ancora da vedere):
     solo il testo torna leggibile col mouse sopra, per poterlo consultare
@@ -77,10 +80,26 @@ vengono versionati.
   cambiano ricerca, filtri, pagina o stato "visto" le card già a schermo si riordinano
   scorrendo (tecnica FLIP) invece di ricomparire, quelle che escono svaniscono sul posto
   e quelle nuove entrano. Con "riduci animazioni" attivo nel sistema è tutto istantaneo
-- Pulsante "Scansiona ora" in alto: apre la pagina Actions di GitHub per avviare
+- "Scansiona ora" nel menu e nel riquadro "Prossimo controllo": apre la pagina Actions di GitHub per avviare
   un controllo manuale senza aspettare la scansione successiva
 - Scorciatoie da tastiera: `/` per cercare, `Esc` per chiudere il player o uscire
   dalla selezione multipla
+
+## Design
+
+Riprende lo stile dashboard di Trackly, solo in versione scura (nessun cambio di tema):
+
+- **Navigazione**: barra laterale a sole icone sul desktop, pillola che galleggia in basso
+  sotto gli 860px. È un solo `<nav>`, cambia soltanto il CSS
+- **Barra in alto**: ricerca, vista griglia/elenco e "Seleziona". Sul desktop resta
+  sempre visibile
+- **Colori**: fondo `#1a1e2c`, card piene `#252a3c`, indaco come colore principale e una
+  sola card in evidenza. Niente gradienti, aloni o vetro. `--accent`, `--ok` e `--bad`
+  sono per testo e icone; `--accent-fill`, `--ok-fill` e `--bad-fill` sono riempimenti e
+  sopra ci va testo bianco. Il verde è solo per "visto"
+- **Font**: Plus Jakarta Sans variabile, un file per tutti i pesi
+
+I token sono nel blocco `:root` di `index.html`.
 
 ## Canali monitorati
 
