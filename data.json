@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-28T06:27:35.492665+00:00",
+  "updated_at": "2026-12-28T22:26:07.835158+00:00",
   "trailers": [
+    {
+      "id": "9kH1wYylE6M",
+      "title": "FolleMente – Capitolo II (2027) | Teaser ITA | La follia dell'amore continua",
+      "channel": "FilmIsNow",
+      "published": "2026-12-28T14:09:12+00:00",
+      "url": "https://www.youtube.com/watch?v=9kH1wYylE6M"
+    },
+    {
+      "id": "Cr9o0ccosyk",
+      "title": "THE LEGEND OF ZELDA (2027) | Trailer ITA | La leggenda prende vita",
+      "channel": "FilmIsNow",
+      "published": "2026-12-28T08:15:14+00:00",
+      "url": "https://www.youtube.com/watch?v=Cr9o0ccosyk"
+    },
     {
       "id": "n1vxFWRDrUM",
       "title": "Bridgerton - Stagione 5 | Teaser ufficiale | Netflix Italia",
@@ -406,20 +420,6 @@
       "channel": "Universal Pictures",
       "published": "2026-12-10T16:00:18+00:00",
       "url": "https://www.youtube.com/watch?v=RkDSm5jytos"
-    },
-    {
-      "id": "pVD0OwwjZEI",
-      "title": "Sonic 4 - Il Film | Trailer Ufficiale",
-      "channel": "Paramount Pictures",
-      "published": "2026-12-10T12:05:19+00:00",
-      "url": "https://www.youtube.com/watch?v=pVD0OwwjZEI"
-    },
-    {
-      "id": "HxEeLaC4ZMM",
-      "title": "BALLE SPAZIALI: UN NUOVO SFORZO (2027) | Trailer ITA | Il ritorno del cult",
-      "channel": "FilmIsNow",
-      "published": "2026-12-10T10:45:39+00:00",
-      "url": "https://www.youtube.com/watch?v=HxEeLaC4ZMM"
     }
   ]
 }
